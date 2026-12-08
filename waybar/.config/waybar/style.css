@@ -1,0 +1,86 @@
+* {
+    font-family: "Cantarell";
+    font-size: 17px;
+    font-weight: 500;
+    min-height: 0;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+    text-shadow: none;
+    outline: none;
+    background-image: none;
+}
+
+window#waybar {
+    background: transparent;
+    color: #deddda;
+    border: none;
+    box-shadow: none;
+}
+
+.modules-left,
+.modules-right {
+    background-color: #2B2B2B;
+    border-radius: 8px;
+    margin: 5px 3px;
+    padding: 0 18px;
+}
+
+.modules-center {
+    background: transparent;
+}
+
+#clock,
+#custom-date {
+    font-size: 17px;
+    font-weight: 700;
+    margin: 0;
+}
+
+#clock {
+    background: #2B2B2B;
+    color: #ffffff;
+    padding: 0 0 0 5px;
+}
+
+#custom-date {
+    background: #2B2B2B;
+    color: #deddda;
+    padding: 0 5px 0 0;
+}
+
+#network,
+#bluetooth,
+#pulseaudio,
+#battery {
+    background: #2B2B2B;
+    color: #deddda;
+    font-size: 17px;
+    font-weight: 500;
+    margin: 0;
+    padding: 0 8px;
+}
+
+#network:hover,
+#bluetooth:hover,
+#pulseaudio:hover,
+#battery:hover {
+    color: #ffffff;
+}
+
+#network.disconnected,
+#network.disabled,
+#bluetooth.off,
+#bluetooth.disabled,
+#pulseaudio.muted {
+    color: #9a9996;
+}
+
+#battery,
+#battery.charging,
+#battery.plugged,
+#battery.warning,
+#battery.critical,
+#battery.full {
+    color: #deddda;
+}

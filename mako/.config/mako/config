@@ -1,0 +1,47 @@
+font=Cantarell 13
+background-color=#2B2B2B
+text-color=#FFFFFF
+border-color=#2B2B2B
+progress-color=over #3584E4
+
+border-size=0
+border-radius=8
+padding=12
+margin=10
+width=400
+height=160
+outer-margin=8
+
+default-timeout=5000
+ignore-timeout=0
+max-visible=5
+
+anchor=top-left
+layer=overlay
+
+icons=1
+markup=1
+actions=1
+
+format=<b>%s</b>\n%b
+
+[urgency=low]
+background-color=#2B2B2B
+text-color=#FFFFFF
+border-color=#2B2B2B
+progress-color=over #5E5C64
+default-timeout=3000
+
+[urgency=normal]
+background-color=#2B2B2B
+text-color=#FFFFFF
+border-color=#2B2B2B
+progress-color=over #3584E4
+default-timeout=5000
+
+[urgency=high]
+background-color=#2B2B2B
+text-color=#FFFFFF
+border-color=#2B2B2B
+progress-color=over #3584E4
+default-timeout=0

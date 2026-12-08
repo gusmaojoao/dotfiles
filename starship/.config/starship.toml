@@ -1,0 +1,60 @@
+"$schema" = 'https://starship.rs/config-schema.json'
+
+add_newline = true
+command_timeout = 500
+
+format = """
+$username$hostname $directory$git_branch$git_status
+$character"""
+
+[username]
+show_always = true
+format = '[$user]($style)'
+style_user = 'bold #D1D0D2'
+
+[hostname]
+ssh_only = false
+format = '[@$hostname]($style) '
+style = 'bold #3584E4'
+
+[directory]
+format = '[$path]($style) '
+style = 'bold #DEDDDA'
+home_symbol = '~'
+truncation_length = 3
+truncation_symbol = '…/'
+read_only = ' 󰌾'
+read_only_style = '#F66151'
+
+[git_branch]
+format = '[ $branch]($style) '
+symbol = ''
+style = 'bold #3584E4'
+truncation_length = 30
+
+[git_status]
+format = '[$all_status$ahead_behind]($style) '
+style = '#9A9996'
+conflicted = '='
+ahead = '⇡'
+behind = '⇣'
+diverged = '⇕'
+untracked = '?'
+stashed = '$'
+modified = '!'
+staged = '+'
+renamed = '»'
+deleted = '✘'
+
+[character]
+success_symbol = '[❯](bold #3584E4)'
+error_symbol = '[❯](bold #F66151)'
+vimcmd_symbol = '[❮](bold #3584E4)'
+
+[cmd_duration]
+min_time = 2000
+format = '[$duration]($style)'
+style = '#7A787D'
+
+[package]
+disabled = true

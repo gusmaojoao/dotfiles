@@ -1,0 +1,13 @@
+spawn-at-startup "waybar"
+spawn-at-startup "wl-paste" "--watch" "cliphist" "store"
+spawn-at-startup "wlsunset" "-l" "-23.5" "-L" "-46.6" "-t" "3000" "-T" "6500"
+spawn-at-startup "swaybg" "-i" "/home/joao/Pictures/Wallpapers/4.jpg"
+
+hotkey-overlay {
+    skip-at-startup
+}
+
+screenshot-path "~/Pictures/Screenshots/Screenshot-%Y-%m-%d-%H-%M-%S.png"
+
+animations {
+}

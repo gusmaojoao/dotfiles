@@ -1,0 +1,6 @@
+include "conf.d/00-input.kdl"
+include "conf.d/01-monitors.kdl"
+include "conf.d/02-layout.kdl"
+include "conf.d/03-session.kdl"
+include "conf.d/04-window-rules.kdl"
+include "conf.d/05-keybinds.kdl"
