@@ -1,0 +1,22 @@
+#!/bin/bash
+
+cliphist list | bemenu \
+    --ignorecase \
+    --list 10 \
+    --line-height 32 \
+    --width-factor 0.35 \
+    --fn "Cantarell 14" \
+    --tb "#303030" \
+    --tf "#FFFFFF" \
+    --fb "#242424" \
+    --ff "#FFFFFF" \
+    --nb "#242424" \
+    --nf "#DEDDDA" \
+    --hb "#383838" \
+    --hf "#FFFFFF" \
+    --sb "#3584E4" \
+    --sf "#FFFFFF" \
+    --cb "#3584E4" \
+    --cf "#FFFFFF" \
+    --hp 14 \
+    --fixed-height | cliphist decode | wl-copy

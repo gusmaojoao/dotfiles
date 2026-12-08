@@ -1,0 +1,20 @@
+#!/usr/bin/env bash
+
+set -euo pipefail
+
+geometry=$(slurp -c "#5E5C64") || exit 0
+
+output_dir="$HOME/Pictures/Screenshots"
+mkdir -p "$output_dir"
+
+filename="$output_dir/Screenshot-$(date +%Y-%m-%d_%H-%M-%S)-$$.png"
+
+grim -g "$geometry" "$filename"
+
+wl-copy --type image/png < "$filename"
+
+notify-send \
+    --app-name="Niri Screenshot" \
+    --urgency=low \
+    "Screenshot captured" \
+    "Saved to Pictures/Screenshots and copied to clipboard."
